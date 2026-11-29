@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "rodrigo-dutertes-icc-trial",
+      "title": "The Sun No Longer Waits",
+      "headline": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+      "date": "2026-11-29",
+      "image": "artworks/rodrigo-dutertes-icc-trial.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "trump-crackdown-shatters-hopes",
       "title": "Salt and No Rain",
       "headline": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
