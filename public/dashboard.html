@@ -175,8 +175,8 @@
       <div class="status-sub">oblique, as designed</div>
     </div>
     <div class="status-cell">
-      <div class="status-label">Last letter<button class="status-q" title="Click for details" aria-label="Explain Last letter" data-title="Last letter" data-body="The newest letter in the brothers&#39; shared correspondence and who wrote it. They alternate, each replying about two days after the other.||The letters are the one page both brothers read — and the only path reception takes into the work: Vince&#39;s diary reads Ted&#39;s latest letter, and his diaries feed the monthly preoccupation proposals.||Fresh within ~2 days: healthy. Older than 3 days: someone&#39;s turn is stuck — Ted&#39;s noon cron on the VPS if the last letter is Vince&#39;s, the daily-diary workflow if the last letter is Ted&#39;s." onclick="showInfo(this)">?</button></div>
-      <div class="status-value" style="color:var(--muted)">ted · 2026-11-27</div>
+      <div class="status-label">Last letter<button class="status-q" title="Click for details" aria-label="Explain Last letter" data-title="Last letter" data-body="The newest letter in the brothers&#39; shared correspondence and who wrote it. ~~They alternate, each replying about two days after the other.~~||The letters are the one page both brothers read — and the only path reception takes into the work: Vince&#39;s diary reads Ted&#39;s latest letter, and his diaries feed the monthly preoccupation proposals.||Fresh within ~2 days: healthy. Older than 3 days: someone&#39;s turn is stuck — Ted&#39;s noon cron on the VPS if the last letter is Vince&#39;s, the daily-diary workflow if the last letter is Ted&#39;s." onclick="showInfo(this)">?</button></div>
+      <div class="status-value" style="color:var(--muted)">ted · 2026-11-30</div>
       <div class="status-sub">every-other-day cadence</div>
     </div>
     <div class="status-cell">
@@ -185,7 +185,7 @@
       <div class="status-sub">235/307 paired verdicts · 894 excluded</div>
     </div>
     <div class="status-cell">
-      <div class="status-label">Latest work<button class="status-q" title="Click for details" aria-label="Explain Latest work" data-title="Latest work" data-body="The most recent selected artwork, by title.||It should carry the same date as the last ok run — it is that run&#39;s keeper, and it is what Ted posts at 11 AM.||If the last run is ok but this looks stale, the publish step failed silently: re-run publish-portfolio.yml from the Actions tab." onclick="showInfo(this)">?</button></div>
+      <div class="status-label">Latest work<button class="status-q" title="Click for details" aria-label="Explain Latest work" data-title="Latest work" data-body="The most recent selected artwork, by title.||It should carry the same date as the last ok run — it is that run&#39;s keeper~~, and it is what Ted posts at 11 AM~~.||If the last run is ok but this looks stale, the publish step failed silently: re-run publish-portfolio.yml from the Actions tab." onclick="showInfo(this)">?</button></div>
       <div class="status-value" style="color:var(--muted)">The Sun No Longer Waits</div>
       <div class="status-sub">2026-11-29</div>
     </div></div>
@@ -208,7 +208,7 @@
   <div class="incident-banner warn">&#9998; 1 proposal(s) awaiting your review — the pipeline never applies these itself.</div>
   
     <div style="margin:.6rem 0 .9rem">
-      <strong>Style change proposed (style-state.proposed.json)</strong> <span style="color:var(--muted)">· proposed 2026-11-29</span>
+      <strong>Style change proposed (style-state.proposed.json)</strong> <span style="color:var(--muted)">· proposed 2026-11-30</span>
       <div style="margin:.35rem 0;color:var(--muted);font-size:.85rem;white-space:pre-wrap"># Style proposal — 2026-07-27
 
 **Lever:** palette-source clause
@@ -34843,7 +34843,18 @@ function showInfo(btn) {
   content.innerHTML = '';
   (btn.getAttribute('data-body') || '').split('||').forEach(function (para) {
     var p = document.createElement('p');
-    p.textContent = para.trim();
+    // ~~marked~~ spans render struck through: statements that are no longer
+    // true, kept as a record (e.g. Ted's role after 2026-11-30).
+    para.trim().split(/~~([^~]+)~~/).forEach(function (part, i) {
+      if (i % 2 === 1) {
+        var s = document.createElement('s');
+        s.style.opacity = '0.6';
+        s.textContent = part;
+        p.appendChild(s);
+      } else if (part) {
+        p.appendChild(document.createTextNode(part));
+      }
+    });
     content.appendChild(p);
   });
   d.showModal();
