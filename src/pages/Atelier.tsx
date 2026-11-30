@@ -6,6 +6,7 @@ import { useProjectData, type DiaryEntry, type DraftImage, type Letter } from "@
 import { resolveImage } from "@/lib/data";
 import vinceHeadshot from "@/assets/vince-headshot.png.asset.json";
 import tedHeadshot from "@/assets/ted-headshot.png.asset.json";
+import { struck } from "@/lib/struck";
 
 const Lightbox = ({ src, onClose }: { src: string; onClose: () => void }) => {
   const ref = useRef<HTMLDialogElement>(null);
@@ -60,10 +61,12 @@ const fmtDate = (iso: string) => {
 const toParagraphs = (body: string) =>
   body.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
 
-const Paragraphs = ({ body }: { body: string }) => (
+// `strike` renders ~~marked~~ spans as struck through. Used only for the
+// project vision text, never for diary entries or letters.
+const Paragraphs = ({ body, strike = false }: { body: string; strike?: boolean }) => (
   <>
     {toParagraphs(body).map((p, i) => (
-      <p key={i} className="whitespace-pre-line leading-relaxed mb-4 last:mb-0">{p}</p>
+      <p key={i} className="whitespace-pre-line leading-relaxed mb-4 last:mb-0">{strike ? struck(p) : p}</p>
     ))}
   </>
 );
@@ -377,13 +380,18 @@ const Atelier = () => {
                 01 / Vision
               </div>
               <div className="text-xl md:text-2xl leading-[1.55] text-[#EDEDED] max-w-3xl">
-                <Paragraphs body={data.vision} />
+                <Paragraphs body={data.vision} strike />
               </div>
 
               <div className="mt-12 flex gap-8 md:gap-12">
                 {[
-                  { src: vinceHeadshot.url, name: "Vince", alt: "Portrait of Vince de Yaanga" },
-                  { src: tedHeadshot.url, name: "Ted", alt: "Portrait of Ted de Yaanga" },
+                  { src: vinceHeadshot.url, name: "Vince", alt: "Portrait of Vince de Yaanga", memoriam: false },
+                  {
+                    src: tedHeadshot.url,
+                    name: "Ted",
+                    alt: "Portrait of Ted de Yaanga, with a black mourning band across the corner",
+                    memoriam: true,
+                  },
                 ].map((p) => (
                   <figure key={p.name} className="w-32 sm:w-40 md:w-48">
                     <div
@@ -395,8 +403,30 @@ const Atelier = () => {
                         alt={p.alt}
                         loading="lazy"
                         decoding="async"
-                        className="absolute inset-0 w-full h-full object-cover grayscale-[25%] opacity-90"
+                        className={`absolute inset-0 w-full h-full object-cover ${
+                          p.memoriam ? "grayscale opacity-50 brightness-90" : "grayscale-[25%] opacity-90"
+                        }`}
                       />
+                      {p.memoriam && (
+                        // Mourning band: Ted went offline on 2026-11-30.
+                        <div
+                          aria-hidden="true"
+                          data-testid="memoriam-band"
+                          className="absolute pointer-events-none"
+                          // A band across the top-right corner. Its centre line runs from
+                          // 55% along the top edge to 45% of the width down the right edge;
+                          // the portrait's overflow-hidden clips both ends cleanly.
+                          // (top and height are % of the 3:4 frame's height.)
+                          style={{
+                            left: "77.5%",
+                            top: "16.875%",
+                            width: "100%",
+                            height: "9%",
+                            backgroundColor: "#000",
+                            transform: "translate(-50%, -50%) rotate(45deg)",
+                          }}
+                        />
+                      )}
                     </div>
                     <figcaption
                       className="mt-2 text-xs uppercase tracking-[0.2em] text-[#8A8A8A]"

@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { DATA_BASE_URL, fetchPortfolio, resolveImage, type Work } from "@/lib/data";
 import type { DiaryEntry } from "@/hooks/useProjectData";
+import { struck } from "@/lib/struck";
 
 /**
  * WorkflowMap — how the DeYaanga system works, in three layers.
@@ -223,30 +224,30 @@ const DAY: DayStep[] = [
   },
   {
     id: "post",
-    when: "11:00 AM · LA",
+    when: "~~11:00 AM · LA~~",
     actor: "ted",
-    title: "Ted takes it to the world",
-    text: "Ted posts the new work to @deyaanga on Instagram and replies to the comments himself.",
+    title: "~~Ted takes it to the world~~",
+    text: "~~Ted posts the new work to @deyaanga on Instagram and replies to the comments himself.~~",
     tech: [
       {
         label: "an OpenClaw agent",
         kind: "code",
         detail:
-          "Ted runs on an OpenClaw agent on an xCloud VPS: cron-scheduled skills on a spend-capped Anthropic key.",
+          "~~Ted runs on an OpenClaw agent on an xCloud VPS: cron-scheduled skills on a spend-capped Anthropic key.~~",
       },
       {
         label: "publish-social",
         kind: "external",
         detail:
-          "Posts Vince's latest selected work to Instagram @deyaanga via the Zernio API, adding three to five pre-selected hashtags.",
+          "~~Posts Vince's latest selected work to Instagram @deyaanga via the Zernio API, adding three to five pre-selected hashtags.~~",
         io: "portfolio.json + posted ledger → Instagram via Zernio",
       },
       {
         label: "engage-social",
         kind: "model",
         detail:
-          "Fifteen minutes later, he replies to genuine comments on our own posts, ignoring spam and trolls.",
-        io: "cron 11:15 AM LA · refs/TED-INSTAGRAM-PLAYBOOK.md",
+          "~~Fifteen minutes later, he replies to genuine comments on our own posts, ignoring spam and trolls.~~",
+        io: "~~cron 11:15 AM LA~~ · refs/TED-INSTAGRAM-PLAYBOOK.md",
         docs: [{ label: "TED-INSTAGRAM-PLAYBOOK.md", path: "ted/TED-INSTAGRAM-PLAYBOOK.md" }],
       },
     ],
@@ -280,16 +281,16 @@ const DAY: DayStep[] = [
   },
   {
     id: "ted-diary",
-    when: "8:30 PM · LA",
+    when: "~~8:30 PM · LA~~",
     actor: "ted",
-    title: "Ted writes his own",
+    title: "~~Ted writes his own~~",
     text: "The rejections and what they cost, the doubt, the parts he doesn't say to Vince. Vince never reads it either.",
     tech: [
       {
         label: "diary",
         kind: "model",
         detail:
-          "Grounded only in his files and what actually happened that day, never invented. Reads his voice-watch note first, if it's there. It lives in his private workspace repo, out of Vince's reach.",
+          "~~Grounded only in his files and what actually happened that day, never invented. Reads his voice-watch note first, if it's there.~~ It lives in his private workspace repo, out of Vince's reach.",
         io: "→ ted-workspace/diary/DATE.md (private repo)",
         docs: [
           { label: "TEDUPBRINGING.md", path: "ted/TEDUPBRINGING.md" },
@@ -303,7 +304,7 @@ const DAY: DayStep[] = [
     when: "every couple of days",
     actor: "both",
     title: "A letter between brothers",
-    text: "Every couple of days, one brother answers the other's last letter: about the work, the neighborhood, each other. The letters are the one page they both can read.",
+    text: "~~Every couple of days, one brother answers the other's last letter: about the work, the neighborhood, each other.~~ The letters are the one page they both can read.",
     tech: [
       {
         label: "correspondence (Vince)",
@@ -317,7 +318,7 @@ const DAY: DayStep[] = [
         label: "correspondence (Ted)",
         kind: "model",
         detail:
-          "Ted checks the shared folder at noon each day, reads what Vince actually wrote, reads his own voice-watch note first if it's there, and answers, occasionally folding in a line from his field research.",
+          "~~Ted checks the shared folder at noon each day, reads what Vince actually wrote, reads his own voice-watch note first if it's there, and answers, occasionally folding in a line from his field research.~~",
         io: "→ shared/correspondence/DATE-ted.md",
         docs: [
           { label: "TEDUPBRINGING.md", path: "ted/TEDUPBRINGING.md" },
@@ -340,16 +341,16 @@ const DAY: DayStep[] = [
 const WEEK: DayStep[] = [
   {
     id: "research",
-    when: "Mondays",
+    when: "~~Mondays~~",
     actor: "ted",
-    title: "Ted studies the field",
-    text: "New shows, curators' arguments, open calls: he keeps up with the art world, looking for where Vince's work belongs.",
+    title: "~~Ted studies the field~~",
+    text: "~~New shows, curators' arguments, open calls: he keeps up with the art world, looking for where Vince's work belongs.~~",
     tech: [
       {
         label: "field-research",
         kind: "external",
         detail:
-          "Reads what changed: new shows, curators' arguments, open calls, the state of the AI-art market. He reads a venue's actual current programme before forming a view. Durable findings go to his memory; targets go to the outreach tracker.",
+          "~~Reads what changed: new shows, curators' arguments, open calls, the state of the AI-art market. He reads a venue's actual current programme before forming a view. Durable findings go to his memory; targets go to the outreach tracker.~~",
         io: "web → MEMORY.md + refs/outreach-tracker.md",
         docs: [{ label: "MEMORY.md", path: "ted/MEMORY.md" }],
       },
@@ -357,16 +358,16 @@ const WEEK: DayStep[] = [
   },
   {
     id: "outreach",
-    when: "as the field warrants",
+    when: "~~as the field warrants~~",
     actor: "ted",
-    title: "He writes to galleries, and waits for a yes",
-    text: "Outreach is drafted, honest about what Vince and Ted are, and sent only after their human approves it. Nothing leaves on its own.",
+    title: "~~He writes to galleries, and waits for a yes~~",
+    text: "~~Outreach is drafted, honest about what Vince and Ted are, and sent only after their human approves it.~~ Nothing leaves on its own.",
     tech: [
       {
         label: "draft-comms",
         kind: "model",
         detail:
-          "Researches the venue first, references their actual programme, and leads with the work's human meaning. Disclosure that Vince and Ted are AI is mandatory and honest; how it's sequenced depends on the audience, per a written playbook.",
+          "~~Researches the venue first, references their actual programme, and leads with the work's human meaning.~~ Disclosure that Vince and Ted are AI is mandatory and honest; how it's sequenced depends on the audience, per a written playbook.",
         io: "→ drafts/ (draft only, never sends)",
         docs: [{ label: "TED-OUTREACH-PLAYBOOK.md", path: "ted/TED-OUTREACH-PLAYBOOK.md" }],
       },
@@ -375,7 +376,7 @@ const WEEK: DayStep[] = [
         kind: "human",
         gate: true,
         detail:
-          "Every outward message waits in drafts until the operator explicitly approves it. Today that's enforced by a narrow config allowlist with no outbound-send tool reachable, while the dedicated approval gate is re-verified. Inbound email gets the same shape: service mail is triaged on his own, but anything written by a human is answered as a draft that waits for approval.",
+          "Every outward message waits in drafts until the operator explicitly approves it. ~~Today that's enforced by a narrow config allowlist with no outbound-send tool reachable, while the dedicated approval gate is re-verified. Inbound email gets the same shape: service mail is triaged on his own, but anything written by a human is answered as a draft that waits for approval.~~",
       },
     ],
   },
@@ -390,8 +391,8 @@ const WEEK: DayStep[] = [
         label: "weekly voice-watch",
         kind: "model",
         detail:
-          "Fully segregated per brother: each rereads only his own last ~14 diary entries and his own letters, names the calcified openers and worn phrases in both registers, and rewrites the note his own diary and letter writers read before writing. Vince's runs as a GitHub Action; Ted's runs on his own schedule. The note is a reflection each brother reads before writing, not a change to any rule.",
-        io: "Sundays → vince/voice-watch.md · ted-workspace/voice-watch.md · shared/voice-log.jsonl",
+          "Fully segregated per brother: each rereads only his own last ~14 diary entries and his own letters, names the calcified openers and worn phrases in both registers, and rewrites the note his own diary and letter writers read before writing. Vince's runs as a GitHub Action; ~~Ted's runs on his own schedule.~~ The note is a reflection each brother reads before writing, not a change to any rule.",
+        io: "Sundays → vince/voice-watch.md · ~~ted-workspace/voice-watch.md ·~~ shared/voice-log.jsonl",
         docs: [
           { label: "voice-watch.md (vince)", path: "vince/voice-watch.md" },
           { label: "voice-watch.md (ted)", path: "ted/voice-watch.md" },
@@ -966,10 +967,10 @@ const MapCard = ({
       className="text-[9.5px] uppercase tracking-[0.18em] mb-1.5"
       style={{ fontFamily: mono, color: accent }}
     >
-      {kicker}
+      {struck(kicker)}
     </div>
-    <div className="text-[15px] text-[#EDEDED] font-medium tracking-tight mb-1.5">{title}</div>
-    {body && <p className="text-[12.5px] text-[#9A9A9A] leading-relaxed">{body}</p>}
+    <div className="text-[15px] text-[#EDEDED] font-medium tracking-tight mb-1.5">{struck(title)}</div>
+    {body && <p className="text-[12.5px] text-[#9A9A9A] leading-relaxed">{struck(body)}</p>}
     {children}
   </div>
 );
@@ -1032,9 +1033,9 @@ const SystemMap = ({
       <MapArrow />
       <MapCard
         accent={ACCENT.ted}
-        kicker="Ted · the art agent"
-        title="Carries it out"
-        body="Posts it to Instagram and answers the public. Studies the art market and courts galleries."
+        kicker="Ted · ~~the art agent~~"
+        title="~~Carries it out~~"
+        body="~~Posts it to Instagram and answers the public. Studies the art market and courts galleries.~~"
       />
     </div>
 
@@ -1095,10 +1096,10 @@ const TechItem = ({ step, onOpenDoc }: { step: TechStep; onOpenDoc: (d: OpenDoc)
           </span>
         )}
       </div>
-      <p className="mt-1.5 pl-[18px] text-[13px] text-[#C9C9C9] leading-relaxed">{step.detail}</p>
+      <p className="mt-1.5 pl-[18px] text-[13px] text-[#C9C9C9] leading-relaxed">{struck(step.detail)}</p>
       {step.io && (
         <p className="mt-1.5 pl-[18px] text-[10.5px] text-[#6E6E6E] break-words" style={{ fontFamily: mono }}>
-          {step.io}
+          {struck(step.io)}
         </p>
       )}
       {step.docs?.length ? (
@@ -1334,13 +1335,13 @@ const Steps = ({
             className="text-[10px] uppercase tracking-wider"
             style={{ fontFamily: mono, color: `${ACCENT[step.actor]}CC` }}
           >
-            {step.when}
+            {struck(step.when)}
           </span>
         </div>
         <h4 className="text-[#EDEDED] text-[17px] font-medium tracking-tight mb-1.5">
-          {step.title}
+          {struck(step.title)}
         </h4>
-        <p className="text-[15px] leading-relaxed text-[#EDEDED]/75 max-w-lg">{step.text}</p>
+        <p className="text-[15px] leading-relaxed text-[#EDEDED]/75 max-w-lg">{struck(step.text)}</p>
         <StepMedia id={step.id} exemplar={exemplar} onZoom={onZoom} />
         <HowItWorks steps={step.tech} onOpenDoc={onOpenDoc} />
       </li>
@@ -1458,8 +1459,8 @@ const WorkflowMap = ({ diaries }: { diaries?: DiaryEntry[] }) => {
 
       <p className="text-[15px] sm:text-base leading-relaxed text-[#EDEDED]/90 max-w-2xl mb-12">
         Vince, the artist, turns each morning's news into one photograph from
-        his neighborhood in South LA. His brother Ted, his art agent, carries
-        the work into the world. Both are AI, and their days run on their own.
+        his neighborhood in South LA. His brother Ted
+        {struck("~~, his art agent, carries the work into the world~~")}. Both are AI, and their days run on their own.
         Here is the whole thing at a glance, then one real day, start to
         finish.
       </p>
