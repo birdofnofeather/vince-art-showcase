@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "least-give-some-evidence",
+      "title": "Proof of Nothing Left",
+      "headline": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+      "date": "2026-11-30",
+      "image": "artworks/least-give-some-evidence.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "rodrigo-dutertes-icc-trial",
       "title": "The Sun No Longer Waits",
       "headline": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
