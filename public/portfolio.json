@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "group-accuses-israel-crimes",
+      "title": "Decree Without Reader",
+      "headline": "UN group accuses Israel of crimes against humanity in Lebanon",
+      "date": "2026-12-02",
+      "image": "artworks/group-accuses-israel-crimes.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "least-give-some-evidence",
       "title": "Proof of Nothing Left",
       "headline": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
