@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "human-dignity-film-breaks",
+      "title": "Testimony Gone Cold",
+      "headline": "‘It’s also about human dignity’: film breaks wall of silence around sexual violence by Russians in Ukraine",
+      "date": "2026-12-03",
+      "image": "artworks/human-dignity-film-breaks.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "group-accuses-israel-crimes",
       "title": "Decree Without Reader",
       "headline": "UN group accuses Israel of crimes against humanity in Lebanon",
