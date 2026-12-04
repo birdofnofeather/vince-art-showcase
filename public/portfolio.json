@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "thousands-missing-since-nepal",
+      "title": "Where Numbers Replace Names",
+      "headline": "Thousands missing since Nepal flood disaster declared dead",
+      "date": "2026-12-04",
+      "image": "artworks/thousands-missing-since-nepal.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "human-dignity-film-breaks",
       "title": "Testimony Gone Cold",
       "headline": "‘It’s also about human dignity’: film breaks wall of silence around sexual violence by Russians in Ukraine",
