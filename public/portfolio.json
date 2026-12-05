@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "eightyone-years-since-she",
+      "title": "Still Walking Toward Zero",
+      "headline": "Eighty-one years since she was pulled from the rubble of Hiroshima, one woman still fights for her dream of a nuclear-free world",
+      "date": "2026-12-05",
+      "image": "artworks/eightyone-years-since-she.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "thousands-missing-since-nepal",
       "title": "Where Numbers Replace Names",
       "headline": "Thousands missing since Nepal flood disaster declared dead",
