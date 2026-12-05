@@ -3811,6 +3811,13 @@
   ],
   "runLog": [
     {
+      "ts": "2026-12-04T08:27:36.958Z",
+      "agent": "vince",
+      "pipeline": "image",
+      "status": "success",
+      "note": "Thousands missing since Nepal flood disaster declared dead"
+    },
+    {
       "ts": "2026-12-03T13:02:29.376Z",
       "agent": "vince",
       "pipeline": "image",
@@ -4152,13 +4159,6 @@
       "pipeline": "image",
       "status": "success",
       "note": "‘We expect war to reach the city soon’: Yemenis stockpile as Houthis advance on Taiz"
-    },
-    {
-      "ts": "2026-10-14T15:39:44.159Z",
-      "agent": "vince",
-      "pipeline": "image",
-      "status": "success",
-      "note": "Ukraine is littered with landmines on a scale last seen in Vietnam. How can they be removed?"
     }
   ]
 }
