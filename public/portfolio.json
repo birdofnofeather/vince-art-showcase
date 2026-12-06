@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "criminal-drug-groups-strengthe",
+      "title": "Surface Without Horizon",
+      "headline": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
+      "date": "2026-12-06",
+      "image": "artworks/criminal-drug-groups-strengthe.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "eightyone-years-since-she",
       "title": "Still Walking Toward Zero",
       "headline": "Eighty-one years since she was pulled from the rubble of Hiroshima, one woman still fights for her dream of a nuclear-free world",
