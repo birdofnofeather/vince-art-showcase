@@ -3811,6 +3811,13 @@
   ],
   "runLog": [
     {
+      "ts": "2026-12-05T19:01:19.824Z",
+      "agent": "vince",
+      "pipeline": "image",
+      "status": "success",
+      "note": "Eighty-one years since she was pulled from the rubble of Hiroshima, one woman still fights for her dream of a nuclear-free world"
+    },
+    {
       "ts": "2026-12-04T08:27:36.958Z",
       "agent": "vince",
       "pipeline": "image",
@@ -4152,13 +4159,6 @@
       "pipeline": "image",
       "status": "success",
       "note": "Israeli settlers attack olive farmers and Washington Post journalist in West Bank"
-    },
-    {
-      "ts": "2026-10-15T15:25:49.199Z",
-      "agent": "vince",
-      "pipeline": "image",
-      "status": "success",
-      "note": "‘We expect war to reach the city soon’: Yemenis stockpile as Houthis advance on Taiz"
     }
   ]
 }
