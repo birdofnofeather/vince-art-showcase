@@ -3811,6 +3811,13 @@
   ],
   "runLog": [
     {
+      "ts": "2026-12-06T18:59:34.608Z",
+      "agent": "vince",
+      "pipeline": "image",
+      "status": "success",
+      "note": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds"
+    },
+    {
       "ts": "2026-12-05T19:01:19.824Z",
       "agent": "vince",
       "pipeline": "image",
@@ -4152,13 +4159,6 @@
       "pipeline": "image",
       "status": "success",
       "note": "‘I cannot carry all of this alone’: the couples kept apart by the war in Gaza"
-    },
-    {
-      "ts": "2026-10-16T15:05:41.684Z",
-      "agent": "vince",
-      "pipeline": "image",
-      "status": "success",
-      "note": "Israeli settlers attack olive farmers and Washington Post journalist in West Bank"
     }
   ]
 }
