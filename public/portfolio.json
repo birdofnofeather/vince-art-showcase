@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "british-businessman-released-y",
+      "title": "Ghosts of Former Bindings",
+      "headline": "British businessman released after 18 years’ imprisonment in Dubai",
+      "date": "2026-12-08",
+      "image": "artworks/british-businessman-released-y.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "criminal-drug-groups-strengthe",
       "title": "Surface Without Horizon",
       "headline": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
