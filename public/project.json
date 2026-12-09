@@ -3811,6 +3811,13 @@
   ],
   "runLog": [
     {
+      "ts": "2026-12-08T22:10:56.711Z",
+      "agent": "vince",
+      "pipeline": "image",
+      "status": "success",
+      "note": "Resisting the ‘anti-gender’ movement in Africa is vital for democracy and peace"
+    },
+    {
       "ts": "2026-12-08T00:14:59.499Z",
       "agent": "vince",
       "pipeline": "image",
@@ -4152,13 +4159,6 @@
       "pipeline": "image",
       "status": "success",
       "note": "Why are people protesting across Europe?"
-    },
-    {
-      "ts": "2026-10-18T14:13:22.619Z",
-      "agent": "vince",
-      "pipeline": "image",
-      "status": "success",
-      "note": "Jamaica says slavery reparations petition to be heard by UK privy council in March 2027"
     }
   ]
 }
