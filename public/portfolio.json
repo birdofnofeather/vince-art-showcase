@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "microplastics-forever-chemical",
+      "title": "What We've Sown Within",
+      "headline": "Microplastics and ‘forever chemicals’ increasingly detected in food, says UN report",
+      "date": "2026-12-11",
+      "image": "artworks/microplastics-forever-chemical.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "ukrainian-town-facing-freezing",
       "title": "Cold Altar, Fading Warmth",
       "headline": "The Ukrainian town facing a freezing winter after repeated strikes on its power plant",
