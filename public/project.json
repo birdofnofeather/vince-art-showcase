@@ -3811,6 +3811,13 @@
   ],
   "runLog": [
     {
+      "ts": "2026-12-11T04:01:12.142Z",
+      "agent": "vince",
+      "pipeline": "image",
+      "status": "success",
+      "note": "Microplastics and ‘forever chemicals’ increasingly detected in food, says UN report"
+    },
+    {
       "ts": "2026-12-10T01:13:07.526Z",
       "agent": "vince",
       "pipeline": "image",
@@ -4152,13 +4159,6 @@
       "pipeline": "image",
       "status": "success",
       "note": "Battle over Meta’s alleged Bolsonaro bias intensifies days before Brazil presidential runoff"
-    },
-    {
-      "ts": "2026-10-20T15:30:56.882Z",
-      "agent": "vince",
-      "pipeline": "image",
-      "status": "success",
-      "note": "People scour strait of Hormuz for spilt cargo after Iran attacks container ships"
     }
   ]
 }
