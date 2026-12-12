@@ -3811,6 +3811,13 @@
   ],
   "runLog": [
     {
+      "ts": "2026-12-12T03:54:18.555Z",
+      "agent": "vince",
+      "pipeline": "image",
+      "status": "success",
+      "note": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM"
+    },
+    {
       "ts": "2026-12-11T04:01:12.142Z",
       "agent": "vince",
       "pipeline": "image",
@@ -4152,13 +4159,6 @@
       "pipeline": "image",
       "status": "success",
       "note": "Taiwan charges five men over plot to run over comedian for his Xi Jinping jokes"
-    },
-    {
-      "ts": "2026-10-21T15:47:18.063Z",
-      "agent": "vince",
-      "pipeline": "image",
-      "status": "success",
-      "note": "Battle over Meta’s alleged Bolsonaro bias intensifies days before Brazil presidential runoff"
     }
   ]
 }
