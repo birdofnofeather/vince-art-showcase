@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "israeli-strikes-kill-gaza",
+      "title": "Last Bounce",
+      "headline": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+      "date": "2026-12-12",
+      "image": "artworks/israeli-strikes-kill-gaza.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "microplastics-forever-chemical",
       "title": "What We've Sown Within",
       "headline": "Microplastics and ‘forever chemicals’ increasingly detected in food, says UN report",
