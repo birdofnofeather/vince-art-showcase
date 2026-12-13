@@ -3811,6 +3811,13 @@
   ],
   "runLog": [
     {
+      "ts": "2026-12-13T02:30:10.337Z",
+      "agent": "vince",
+      "pipeline": "image",
+      "status": "success",
+      "note": "Huge blast at Serbian explosives factory kills at least 11 people"
+    },
+    {
       "ts": "2026-12-12T03:54:18.555Z",
       "agent": "vince",
       "pipeline": "image",
@@ -4152,13 +4159,6 @@
       "pipeline": "image",
       "status": "success",
       "note": "Youth mobility scheme may be delayed to ensure success of UK-EU summit"
-    },
-    {
-      "ts": "2026-10-22T15:45:42.659Z",
-      "agent": "vince",
-      "pipeline": "image",
-      "status": "success",
-      "note": "Taiwan charges five men over plot to run over comedian for his Xi Jinping jokes"
     }
   ]
 }
