@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "huge-blast-serbian-explosives",
+      "title": "Where the House Stood",
+      "headline": "Huge blast at Serbian explosives factory kills at least 11 people",
+      "date": "2026-12-13",
+      "image": "artworks/huge-blast-serbian-explosives.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "israeli-strikes-kill-gaza",
       "title": "Last Bounce",
       "headline": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
