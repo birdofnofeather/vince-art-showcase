@@ -3811,6 +3811,13 @@
   ],
   "runLog": [
     {
+      "ts": "2026-12-14T02:18:01.977Z",
+      "agent": "vince",
+      "pipeline": "image",
+      "status": "success",
+      "note": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids"
+    },
+    {
       "ts": "2026-12-13T02:30:10.337Z",
       "agent": "vince",
       "pipeline": "image",
@@ -4152,13 +4159,6 @@
       "pipeline": "image",
       "status": "success",
       "note": "Russia bombards Kyiv with missiles hours after agreeing to resume talks with Ukraine"
-    },
-    {
-      "ts": "2026-10-23T15:34:06.411Z",
-      "agent": "vince",
-      "pipeline": "image",
-      "status": "success",
-      "note": "Youth mobility scheme may be delayed to ensure success of UK-EU summit"
     }
   ]
 }
