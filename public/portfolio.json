@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "public-inquiry-orders-new",
+      "title": "Evidence of Another Life",
+      "headline": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
+      "date": "2026-12-14",
+      "image": "artworks/public-inquiry-orders-new.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "huge-blast-serbian-explosives",
       "title": "Where the House Stood",
       "headline": "Huge blast at Serbian explosives factory kills at least 11 people",
