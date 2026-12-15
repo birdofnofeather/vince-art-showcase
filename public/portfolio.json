@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "revered-indigenous-leader-raon",
+      "title": "The Words Outlast the Voice",
+      "headline": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+      "date": "2026-12-15",
+      "image": "artworks/revered-indigenous-leader-raon.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "public-inquiry-orders-new",
       "title": "Evidence of Another Life",
       "headline": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
