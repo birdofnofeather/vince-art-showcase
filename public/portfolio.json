@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "lifes-victory-death-ivf",
+      "title": "Before He Became Past",
+      "headline": "‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war",
+      "date": "2026-12-17",
+      "image": "artworks/lifes-victory-death-ivf.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "diplomats-call-release-report",
       "title": "Loaded With Silence",
       "headline": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
