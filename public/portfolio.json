@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "says-china-quoted-trump",
+      "title": "One Glass Between Us",
+      "headline": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+      "date": "2026-12-19",
+      "image": "artworks/says-china-quoted-trump.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "why-europes-protected-areas",
       "title": "Ungrazed, Ungoverned, Unguarded",
       "headline": "Why Europe’s protected areas are increasingly at risk of wildfire",
