@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "mark-carney-fined-c100",
+      "title": "Loose Change, Loose Ethics",
+      "headline": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
+      "date": "2026-12-20",
+      "image": "artworks/mark-carney-fined-c100.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "says-china-quoted-trump",
       "title": "One Glass Between Us",
       "headline": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
