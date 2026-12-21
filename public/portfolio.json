@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "two-saudi-diplomats-accused",
+      "title": "Immunity Swallows the Key",
+      "headline": "Two Saudi diplomats accused of rape reportedly flee UK",
+      "date": "2026-12-21",
+      "image": "artworks/two-saudi-diplomats-accused.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "mark-carney-fined-c100",
       "title": "Loose Change, Loose Ethics",
       "headline": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
