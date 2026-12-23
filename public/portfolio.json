@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "12dayold-boy-dies-gaza",
+      "title": "Milk Before the Mouth",
+      "headline": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+      "date": "2026-12-23",
+      "image": "artworks/12dayold-boy-dies-gaza.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "two-saudi-diplomats-accused",
       "title": "Immunity Swallows the Key",
       "headline": "Two Saudi diplomats accused of rape reportedly flee UK",
