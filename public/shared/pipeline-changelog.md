@@ -4,6 +4,15 @@ Every behavioral change to the pipeline gets one entry here, newest first.
 This file is the reversibility record: each entry names its commit and its revert path.
 Append an entry in the same commit as the change itself.
 
+## 2026-12-22 — Story silence no longer blocks every story; auto-retry can start runs
+- **What broke.** On 2026-12-22 both image runs stopped at step 2 with "No fresh stories in today's digest": all 46 stories were marked as recently covered. The 2026-12-17 silence entry had no anchor keywords, so it fell back to every headline word ("their", "war", "children", "died", ...). Silence matching was a substring search over 2000 characters of body text, so "their" matched nearly every story and "war" also matched "award". From 12-18 on, 43 to 46 of about 47 stories a day were silenced.
+- **New `vince/pipelines/image/silence_match.js`**, used by `fetch_news.js`: topics match whole words only; a topic that matches more than 20% of today's stories (at least 3) is ignored for the day and logged; a story is silenced when a remaining topic is in its headline or standfirst, or two remaining topics are in its text. On the 12-21 digest with today's clusters this silences 17 of 46 stories instead of 45.
+- **`assemble_prompt.js`**: the headline-word fallback for silence topics now drops common words such as "their", "says", "new", "people".
+- **`daily-run-retry.yml`**: dispatches the retry with the built-in `GITHUB_TOKEN` (`actions: write`). `PIPELINE_BOT_TOKEN` has no Actions write access, so both retries on 12-22 failed with HTTP 403.
+- Files: `vince/pipelines/image/silence_match.js`, `vince/pipelines/image/silence_match.test.js`, `vince/pipelines/image/fetch_news.js`, `vince/pipelines/image/assemble_prompt.js`, `.github/workflows/daily-run-retry.yml`, `package.json` (`npm run test-silence`).
+- Commit: (this commit). Revert path: `git revert` this commit.
+- Verified: `npm run test-silence` (4 tests); `node --check` on both scripts; replay of the 12-21 digest against the active clusters.
+
 ## 2026-11-30 — Statements about Ted that are no longer true are struck through, not deleted
 - Owner decision: keep the site's text, but strike through what stopped being true when Ted went offline.
 - `publish_project.js`: the Atelier vision text marks "and art agent" and "Ted carries them into the world." with `~~...~~`. The showcase renders `~~` spans struck through (vince-art-showcase `src/lib/struck.tsx`), only in the vision text, never in diaries or letters.
