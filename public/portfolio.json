@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "bolivian-miners-trapped-nio",
+      "title": "Weight of the Saved",
+      "headline": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "date": "2026-12-24",
+      "image": "artworks/bolivian-miners-trapped-nio.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "12dayold-boy-dies-gaza",
       "title": "Milk Before the Mouth",
       "headline": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
