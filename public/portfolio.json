@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "money-homes-hope-nepal",
+      "title": "Buried Before the Threshold",
+      "headline": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+      "date": "2026-12-25",
+      "image": "artworks/money-homes-hope-nepal.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "bolivian-miners-trapped-nio",
       "title": "Weight of the Saved",
       "headline": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
