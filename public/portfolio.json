@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "there-nothing-left-ukrainian",
+      "title": "What the Soil Keeps",
+      "headline": "‘There is nothing left’: a Ukrainian woman’s escape from Russian-occupied Oleshky",
+      "date": "2026-12-27",
+      "image": "artworks/there-nothing-left-ukrainian.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "houthi-drone-strike-reportedly",
       "title": "Where Light Cannot Follow",
       "headline": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
