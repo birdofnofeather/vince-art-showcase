@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "finally-americans-came-slept",
+      "title": "Waiting, Then Nothing Came",
+      "headline": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers Cubans",
+      "date": "2026-12-28",
+      "image": "artworks/finally-americans-came-slept.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "there-nothing-left-ukrainian",
       "title": "What the Soil Keeps",
       "headline": "‘There is nothing left’: a Ukrainian woman’s escape from Russian-occupied Oleshky",
