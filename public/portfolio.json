@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "cubas-leader-country-surrender",
+      "title": "Roots That Will Not Yield",
+      "headline": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+      "date": "2026-12-29",
+      "image": "artworks/cubas-leader-country-surrender.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "finally-americans-came-slept",
       "title": "Waiting, Then Nothing Came",
       "headline": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers Cubans",
