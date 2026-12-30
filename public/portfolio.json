@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "number-palestinians-killed-gaz",
+      "title": "Still Waiting for Hands",
+      "headline": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "date": "2026-12-30",
+      "image": "artworks/number-palestinians-killed-gaz.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "cubas-leader-country-surrender",
       "title": "Roots That Will Not Yield",
       "headline": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
