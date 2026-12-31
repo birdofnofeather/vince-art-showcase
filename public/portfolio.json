@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "dozens-feared-dead-avalanche",
+      "title": "Still Looking",
+      "headline": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+      "date": "2026-12-31",
+      "image": "artworks/dozens-feared-dead-avalanche.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "number-palestinians-killed-gaz",
       "title": "Still Waiting for Hands",
       "headline": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
