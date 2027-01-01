@@ -5,6 +5,16 @@
   },
   "works": [
     {
+      "slug": "hungarian-police-arrest-man",
+      "title": "Paperwork Erases the Child",
+      "headline": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+      "date": "2027-01-01",
+      "image": "artworks/hungarian-police-arrest-man.jpg",
+      "width": 1024,
+      "height": 1280,
+      "selected": true
+    },
+    {
       "slug": "dozens-feared-dead-avalanche",
       "title": "Still Looking",
       "headline": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
